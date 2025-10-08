@@ -1,0 +1,5 @@
+sku,name,barcode,vat,price,unit,stock
+P001,Ahşap Masa,1234567890,18,1200,adet,10
+P002,Sandalye,0987654321,18,250,adet,50
+P003,Kitaplık,4567891230,8,900,adet,5
+P004,Kanepe,9876543210,18,3500,adet,3
